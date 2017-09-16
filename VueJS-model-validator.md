@@ -1,5 +1,3 @@
-# vuejs-model-validator
-
 This is a data validator inspired by https://github.com/yiminghe/async-validator and adapted to VueJS fixing the lack of other data validators and with the following features:
 
 ### Template agnostic.
