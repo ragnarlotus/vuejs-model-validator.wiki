@@ -1,0 +1,46 @@
+# Usage
+First you need to import the mixin and then add it to you vue component.
+
+Then just create an object in the component named "validations" imitating the data structure, with an object with the validators as value.
+
+The included validators are:
+
+* Check the type of value (`type: 'email'`)
+
+  > type: (String) ['boolean', 'nombre', 'integer', 'float', 'string', 'url', 'email', 'date']
+
+* Check if value is empty (`required: true`)
+
+  > required: (Boolean)
+
+* Check the value against regular expression (`regexp: /^[0-9]$/`)
+
+  > regexp: (RegExp)
+
+* Check if value is greater than the number specified (`min: 5`)
+
+  > min: (Number)
+
+* Check if value is less than the number specified (`max: 99`)
+
+  > max: (Number)
+
+* Check if value lengh is greater than the number specified (`minlen: 6`)
+
+  > minlen: (Number)
+
+* Check if value lengh is less than the number specified (`maxlen: 24`)
+
+  > maxlen: (Number)
+
+* Check if value lengh is exactly the number specified (`required: 9`)
+
+  > length: (Number)
+
+* Check if value equals another value (`equals: 'user.passwordRepeat'`)
+
+  > equals: (String)
+
+* Check if value is one of an array (`isin: ['house', 'car', 'tree', 'clouds']`)
+
+  > isin: (Array)
