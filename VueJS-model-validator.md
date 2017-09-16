@@ -1,18 +1,18 @@
 This is a data validator inspired by https://github.com/yiminghe/async-validator and adapted to VueJS fixing the lack of other data validators and with the following features:
 
-### Template agnostic.
+### Template agnostic
 No matter what template library you use, this validator will simply work.
 
-### Simplicity in custom validations.
+### Simplicity in custom validations
 Focused in developer easiness to save time and headaches.
 
-### Maintain validations reactivity when data replaced.
+### Maintain validations reactivity when data replaced
 When an object is loaded from server you can set it without worring, it will restore attribute watchers.
 
 ### Data tree support (objects and array of objects)
 If you have multiple data objects to validate this mixin will deal with it without trouble.
 
-### Very simple logic performing validations by order and skipping the rest when validation fails.
+### Very simple logic performing validations by order and skipping the rest when validation fails
 If a validation in value fails will not run the rest to validations for the value, reducing time considerably.
 
 ### Support for promises
