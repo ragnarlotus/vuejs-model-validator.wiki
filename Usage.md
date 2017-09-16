@@ -32,7 +32,7 @@ The included validators are:
 
   > maxlen: (Number)
 
-* Check if value lengh is exactly the number specified (`Example -> required: 9`)
+* Check if value lengh is exactly the number specified (`Example -> length: 9`)
 
   > length: (Number)
 
