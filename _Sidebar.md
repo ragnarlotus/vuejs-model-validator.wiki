@@ -1,5 +1,4 @@
 [Home](https://github.com/deulos/vuejs-model-validator/wiki)
-
 [Installation](https://github.com/deulos/vuejs-model-validator/wiki/Installation)
 
 [Configuration](https://github.com/deulos/vuejs-model-validator/wiki/Configuration)
