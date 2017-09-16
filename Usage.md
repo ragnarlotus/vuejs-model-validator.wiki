@@ -81,7 +81,7 @@ The included validators are:
             email: { required: true, type: 'email', checkEmail: (vm, email) => {
                return vm.$http.post('/users/check/email', { email: email });
             }},
-            password: { required: true, minlen: config.user.minPasswordLength },
+            password: { required: true, minlen: 5 },
             passwordRepeat: { required: true, equals: 'register.password' }
          }
       }
