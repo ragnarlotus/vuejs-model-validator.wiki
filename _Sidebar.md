@@ -1,4 +1,7 @@
-1
-2
-3
-4
+Home
+[Installation](https://github.com/deulos/vuejs-model-validator/wiki/Installation)
+[Configuration](https://github.com/deulos/vuejs-model-validator/wiki/Configuration)
+[Usage](https://github.com/deulos/vuejs-model-validator/wiki/Usage)
+[Custom validation](https://github.com/deulos/vuejs-model-validator/wiki/Custom-validation)
+[Check validation](https://github.com/deulos/vuejs-model-validator/wiki/Check-validation)
+[Displaying errors](https://github.com/deulos/vuejs-model-validator/wiki/Displaying-errors)
