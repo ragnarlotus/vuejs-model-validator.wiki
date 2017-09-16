@@ -8,39 +8,39 @@ The included validators are:
 
   > type: (String) ['boolean', 'nombre', 'integer', 'float', 'string', 'url', 'email', 'date']
 
-* Check if value is empty (`required: true`)
+* Check if value is empty (`Example -> required: true`)
 
   > required: (Boolean)
 
-* Check the value against regular expression (`regexp: /^[0-9]$/`)
+* Check the value against regular expression (`Example -> regexp: /^[0-9]$/`)
 
   > regexp: (RegExp)
 
-* Check if value is greater than the number specified (`min: 5`)
+* Check if value is greater than the number specified (`Example -> min: 5`)
 
   > min: (Number)
 
-* Check if value is less than the number specified (`max: 99`)
+* Check if value is less than the number specified (`Example -> max: 99`)
 
   > max: (Number)
 
-* Check if value lengh is greater than the number specified (`minlen: 6`)
+* Check if value lengh is greater than the number specified (`Example -> minlen: 6`)
 
   > minlen: (Number)
 
-* Check if value lengh is less than the number specified (`maxlen: 24`)
+* Check if value lengh is less than the number specified (`Example -> maxlen: 24`)
 
   > maxlen: (Number)
 
-* Check if value lengh is exactly the number specified (`required: 9`)
+* Check if value lengh is exactly the number specified (`Example -> required: 9`)
 
   > length: (Number)
 
-* Check if value equals another value (`equals: 'user.passwordRepeat'`)
+* Check if value equals another value (`Example -> equals: 'user.passwordRepeat'`)
 
   > equals: (String)
 
-* Check if value is one of an array (`isin: ['house', 'car', 'tree', 'clouds']`)
+* Check if value is one of an array (`Example -> isin: ['house', 'car', 'tree', 'clouds']`)
 
   > isin: (Array)
 
