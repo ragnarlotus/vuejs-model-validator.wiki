@@ -4,7 +4,7 @@ Then just create an object in the component named "validations" imitating the da
 
 The included validators are:
 
-* Check the type of value (`type: 'email'`)
+* Check the type of value (`Example -> type: 'email'`)
 
   > type: (String) ['boolean', 'nombre', 'integer', 'float', 'string', 'url', 'email', 'date']
 
