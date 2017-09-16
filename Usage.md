@@ -1,4 +1,3 @@
-# Usage
 First you need to import the mixin and then add it to you vue component.
 
 Then just create an object in the component named "validations" imitating the data structure, with an object with the validators as value.
