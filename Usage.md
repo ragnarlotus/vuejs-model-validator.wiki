@@ -43,3 +43,48 @@ The included validators are:
 * Check if value is one of an array (`isin: ['house', 'car', 'tree', 'clouds']`)
 
   > isin: (Array)
+
+## Example of usage:
+```js
+<script>
+   import vmv from 'vuejs-model-validator';
+
+   export default {
+      mixins: [ vmv ],
+
+      data() {
+         return {
+            login: {
+               email: null,
+               password: null
+            },
+
+            register: {
+               alias: null,
+               email: null,
+               password: null,
+               passwordRepeat: null
+            }
+         };
+      },
+
+      validations: {
+         login: {
+            email: { required: true, type: 'email' },
+            password: { required: true, minlen: config.user.minPasswordLength },
+         },
+
+         register: {
+            alias: { required: true, minlen: 5, checkAlias: (vm, alias) => {
+               return vm.$http.post('/users/check/alias', { alias: alias });
+            }},
+            email: { required: true, type: 'email', checkEmail: (vm, email) => {
+               return vm.$http.post('/users/check/email', { email: email });
+            }},
+            password: { required: true, minlen: config.user.minPasswordLength },
+            passwordRepeat: { required: true, equals: 'register.password' }
+         }
+      }
+   }
+</script>
+```
