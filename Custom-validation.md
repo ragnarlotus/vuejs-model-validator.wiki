@@ -1,11 +1,9 @@
 To create a custom validator just give any non existing name and define it as a function that receives three parameters, current vue component, the value to check, and a callback.
 
 ```js
-data() {
-   return {
-      fullName: null
-   };
-},
+data: () => ({
+   fullName: null
+}),
 
 validations: {
    fullName: {
