@@ -6,7 +6,7 @@ The included validators are:
 
 * Check the type of value (`Example -> type: 'email'`)
 
-  > type: (String) ['boolean', 'nombre', 'integer', 'float', 'string', 'url', 'email', 'date']
+  > type: (String) ['boolean', 'number', 'integer', 'float', 'string', 'url', 'email', 'date']
 
 * Check if value is empty (`Example -> required: true`)
 
@@ -71,7 +71,7 @@ The included validators are:
       validations: {
          login: {
             email: { required: true, type: 'email' },
-            password: { required: true, minlen: config.user.minPasswordLength },
+            password: { required: true, minlen: 5 },
          },
 
          register: {
