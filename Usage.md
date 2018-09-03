@@ -4,45 +4,18 @@ Then just create an object in the component named "validations" imitating the da
 
 The included validators are:
 
-* Check the type of value (`Example -> type: 'email'`)
-
-  > type: (String) ['boolean', 'number', 'integer', 'float', 'string', 'url', 'email', 'date']
-
-* Check if value is empty (`Example -> required: true`)
-
-  > required: (Boolean)
-
-* Check the value against regular expression (`Example -> regexp: /^[0-9]$/`)
-
-  > regexp: (RegExp)
-
-* Check if value is greater than the number specified (`Example -> min: 5`)
-
-  > min: (Number)
-
-* Check if value is less than the number specified (`Example -> max: 99`)
-
-  > max: (Number)
-
-* Check if value lengh is greater than the number specified (`Example -> minlen: 6`)
-
-  > minlen: (Number)
-
-* Check if value lengh is less than the number specified (`Example -> maxlen: 24`)
-
-  > maxlen: (Number)
-
-* Check if value lengh is exactly the number specified (`Example -> length: 9`)
-
-  > length: (Number)
-
-* Check if value equals another value (`Example -> equals: 'user.passwordRepeat'`)
-
-  > equals: (String)
-
-* Check if value is one of an array (`Example -> isin: ['house', 'car', 'tree', 'clouds']`)
-
-  > isin: (Array)
+| Name | Type | Description | Example |
+|------|------|-------------|---------|
+| type | String | Check the type of value. Possible values are boolean, number, integer, float, string, url, email and date | `type: 'email'` |
+| required | Boolean | Check if value is empty | `required: true` |
+| regexp | RegExp | Check the value against given regular expression | `regexp: /^[0-9]$/` |
+| min | Number | Check if value is greater than the number specified | `min: 5` |
+| max | Number | Check if value is less than the number specified | `max: 99` |
+| minlen | Number | Check if value lengh is greater than the number specified | `minlen: 6` |
+| maxlen | Number | Check if value lengh is less than the number specified | `maxlen: 24` |
+| length | Number | Check if value lengh is exactly the number specified | `length: 9` |
+| equals | String | Check if value equals another value | `equals: 'user.passwordRepeat'` |
+| isin | Array | Check if value is one of an array | `isin: ['house', 'car', 'tree', 'clouds']` |
 
 ## Example of usage:
 ```js
