@@ -25,21 +25,19 @@ The included validators are:
    export default {
       mixins: [ vmv ],
 
-      data() {
-         return {
-            login: {
-               email: null,
-               password: null
-            },
+      data: () => ({
+         login: {
+            email: null,
+            password: null
+         },
 
-            register: {
-               alias: null,
-               email: null,
-               password: null,
-               passwordRepeat: null
-            }
-         };
-      },
+         register: {
+            alias: null,
+            email: null,
+            password: null,
+            passwordRepeat: null
+         }
+      }),
 
       validations: {
          login: {
