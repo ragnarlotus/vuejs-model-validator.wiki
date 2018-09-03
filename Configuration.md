@@ -1,4 +1,9 @@
-Messages can set the validation text by adding them to the component:
+The only configurable part of the validator is the internationalization messages.
+
+### Messages
+
+You can customize the messages by defining the variable validationMessages as object with the messages per rule in the Vue component.
+
 ```js
 validationMessages: {
    type: 'This is not a valid {rule}',
@@ -13,4 +18,5 @@ validationMessages: {
    enum: 'Must be one of {rule}'
 }
 ```
+
 It will mix and replace the messages specified.
