@@ -41,3 +41,11 @@ customValidators: {
    }
 }
 ```
+
+### Parameters
+| Name | Description |
+|------|-------------|
+| rules | The object rules defined for the variable, `{ required: true, type: 'email', hasLetter: 'a' }` in the previous case |
+| value | Is the current value of the variable |
+| data | Is the whole data object of vue component, useful if you want to interact with other values |
+| vmv | Is the core of the validations which manages, watches and validates the rules, used here mostly to get the error messages |
