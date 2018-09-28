@@ -22,3 +22,22 @@ validations: {
 ```
 
 In the callback just call it when validation is finished, with an empty value if validation success or with a string message of the error.
+
+If you have custom validators that are used frequently you can just add them the following way:
+
+```js
+validations: {
+   login: {
+      email: { required: true, type: 'email', hasLetter: 'a' },
+   }
+},
+
+customValidators: {
+   hasLetter: function(rules, value, data, vmv) {
+      if (value.indexOf(rules.hasLetter) !== -1)
+         return;
+
+      return 'Letter '+ rules.hasLetter +' not found';
+   }
+}
+```
