@@ -21,6 +21,8 @@ The basics are the same but now it has more options and much more improvements. 
 
 Because of all new features and easier reach, I renamed the component to vue-daval (**Vue** **Da**ta **Val**idation)
 
+So this version will not be updated anymore and you have to switch to the new branch. But do not worry, update will be easy and straight as the simplicity is maintained and even increased.
+
 ## Overview
 
 This is a Vue data validator, developed with the lack of other valiadtors in mind.
